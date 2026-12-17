@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/stages/avitohagglestage.tsx","./src/components/stages/certificatestage.tsx","./src/components/stages/checkboxstage.tsx","./src/components/stages/mayosqueezestage.tsx","./src/components/stages/newyeargridstage.tsx","./src/components/stages/uglytreestage.tsx","./src/utils/sound.ts"],"version":"5.9.3"}
